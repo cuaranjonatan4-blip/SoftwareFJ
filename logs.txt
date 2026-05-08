@@ -1,0 +1,6 @@
+2026-05-07 19:03:41.935324 - El nombre no puede estar vacío
+2026-05-07 19:03:41.945636 - La duración debe ser mayor a cero
+2026-05-07 19:03:41.946013 - division by zero
+2026-05-07 19:06:54.047255 - El nombre no puede estar vacío
+2026-05-07 19:06:54.048136 - La duración debe ser mayor a cero
+2026-05-07 19:06:54.048410 - division by zero
